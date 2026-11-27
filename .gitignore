@@ -1,0 +1,21 @@
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Dependencies & package manager state
+node_modules/
+.pnpm-store/
+
+# Build artifacts & TypeScript incremental state
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store

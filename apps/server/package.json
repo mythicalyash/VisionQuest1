@@ -1,0 +1,31 @@
+{
+  "name": "@vision-house/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --exclude '../../node_modules/**' --exclude 'node_modules/**' --exclude 'dist/**' src/index.ts",
+    "build": "tsc -b && tsc -p tsconfig.typecheck.json --noEmit",
+    "test": "vitest run",
+    "start": "node dist/index.js",
+    "cli": "tsx src/cli.ts",
+    "router:table": "tsx src/router/printTable.ts",
+    "watch": "tsx src/watch.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@google/genai": "^2.32.0",
+    "@vision-house/shared": "workspace:*",
+    "fastify": "^5.12.8",
+    "openai": "^6.49.0",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
